@@ -1,2 +1,2 @@
 // ★ 只要改這一行：把引號裡換成你的 Apps Script 網址（/exec 結尾）
-window.SWAP_API = 'https://script.googleusercontent.com/macros/echo?user_content_key=AYwcFuoguSj3IhFzO6g-kzm1EmIQiDpOxYlzh_uh2j8n-AwcKWSOMPs-vTsZz8BJxxwW9SWyT8UJ7Pncw6nXNuGiZj1H2VMr8cV9eztgfUDTzL-23xisKL-TGxxh_RwSOZ44exDZZgMoT8n3GA79vb9sqgQLiBFT21I5Yu1BrCBCZV4Xet5XF1f0vA9m7DwWhdBIPNANnkpUyvfLGI6h_2_Ozoizo0v2did_XmY9-4YVJof1Yux_ivhgXtJGq176yy4PWZeh0Jq-sSwCw89HKG0NMI4hiyPWNw&lib=MF7wpXfVzKNIBMUucpDCIB-80YiVyB9Bi';
+window.SWAP_API = 'https://script.google.com/macros/s/AKfycbwgOBuNaoeO2wDTUx1SLt0dRUZMnRuJsoSnzNFHR-bxbk0wpJQpfXA91UeNIBJ-7Ph3Og/exec';
